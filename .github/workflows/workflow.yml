@@ -22,7 +22,7 @@ env:
   VINYL91: '9.1.1'
   VINYL60: '6.0.18'
   
-  BASE_IMAGE_REVISION: r24
+  BASE_IMAGE_REVISION: r26
 
 jobs:
   setup:
